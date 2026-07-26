@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Тимчасовий файл, який створюється під час запису data.json
+storage/*.json.tmp
+storage/*.broken

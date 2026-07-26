@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    container_name: umt-pythonweb-hw-03
+    ports:
+      - "3000:3000"
+    volumes:
+      # storage/data.json лежить на хості, а не всередині контейнера:
+      # дані переживають перезапуск і видалення контейнера.
+      - ./storage:/app/storage
+    restart: unless-stopped
